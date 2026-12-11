@@ -8,7 +8,9 @@ export default defineConfig(() => {
   return {
     plugins: [
       react(),
-      tailwindcss(),
+      // Sin optimizar/minificar el CSS con Lightning CSS: su binario nativo redondea distinto
+      // en Windows y Linux al convertir colores, y rompería el build reproducible.
+      tailwindcss({ optimize: false }),
       // Build de las apps: la CSP va dentro del HTML (en Android no hay encabezados HTTP).
       {
         name: 'qpay-app-csp',
@@ -52,6 +54,7 @@ export default defineConfig(() => {
     build: {
       // Nada de recursos incrustados como data: (la CSP solo permite archivos propios).
       assetsInlineLimit: 0,
+      cssMinify: false,
     },
     resolve: {
       alias: {
