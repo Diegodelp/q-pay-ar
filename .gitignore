@@ -1,0 +1,27 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Base de datos local y clave de desarrollo del Guardián
+data/
+*.DEV-ONLY.key
+
+# Builds de las apps (Windows / Android)
+dist-app/
+release/
+desktop/app-config.json
+android/app/build/
+android/build/
+android/.gradle/
+android/local.properties
+
+# Llaves: la secreta de release y la identidad del servidor NUNCA van al repo
+*.secret
+
+# Metadatos locales de Google AI Studio
+.aistudio/

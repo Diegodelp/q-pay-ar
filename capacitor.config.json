@@ -1,0 +1,18 @@
+{
+  "appId": "ar.qpay.vault",
+  "appName": "Q-Pay AR",
+  "webDir": "dist-app",
+  "server": {
+    "androidScheme": "https",
+    "hostname": "localhost"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": false,
+    "captureInput": true
+  },
+  "plugins": {
+    "CapacitorHttp": { "enabled": false },
+    "CapacitorCookies": { "enabled": false }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Q-Pay AR",
+  "description": "Billetera Bitcoin de demostración resistente a computadoras cuánticas sin soft fork: UTXOs con candados SHA-256 y Guardián, rescate CSV, sismógrafo de canarios y firmas ML-DSA-65.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
