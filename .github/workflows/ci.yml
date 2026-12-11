@@ -24,8 +24,8 @@ jobs:
         run: |
           npm run build | tee build.log
           grep "hash del build" build.log
-      - name: Publicar el manifiesto del build
+      - name: Publicar el build (para comparar con el tuyo)
         uses: actions/upload-artifact@v4
         with:
-          name: integrity-linux
-          path: dist/integrity.json
+          name: build-linux
+          path: dist/
