@@ -1,5 +1,7 @@
 # Q-Pay AR · Quantum Fortress
 
+[![CI](https://github.com/Diegodelp/q-pay-ar/actions/workflows/ci.yml/badge.svg)](https://github.com/Diegodelp/q-pay-ar/actions/workflows/ci.yml)
+
 **Una bóveda personal de Bitcoin pensada para un mundo con computadoras cuánticas, sin soft fork y sin tocar el consenso.**
 
 > ⚠️ **DEMO — NO USAR CON FONDOS REALES.**
@@ -127,6 +129,8 @@ npm run lint    # tipos (TypeScript)
 npm test        # 40 tests (≈60 s)
 npm run build   # build reproducible: imprime un hash que tiene que dar igual en cualquier máquina
 ```
+
+El build es reproducible entre sistemas: Windows y Linux dan el mismo hash para el mismo commit. Cada corrida del [CI](https://github.com/Diegodelp/q-pay-ar/actions/workflows/ci.yml) publica su build (artefacto `build-linux`) y lo imprime en el log, para que puedas compararlo con el tuyo.
 
 | Suite | Qué prueba |
 |---|---|
